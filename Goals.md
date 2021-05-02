@@ -16,7 +16,9 @@ Na teoria dos grafos, busca em largura é um algoritmo de busca em grafos utiliz
 
 <img src="https://i.ytimg.com/vi/vhiO4WsHA6c/maxresdefault.jpg"  height="" >
 
-# Goals <img src="https://image.flaticon.com/icons/png/512/1462/1462402.png"  width ="28px" height="28px" >
-* Pull request 1
-* Pull request 2
-* Pull request 3
+# Goals <img src="https://image.flaticon.com/icons/png/512/1462/1462402.png"  width ="28px" height="28px">
+
+* [Documentação](https://github.com/Korzre/Snake_Game_BFS/issues/1#issue-873886933)
+* [Jogo Snake persona](https://github.com/Korzre/Snake_Game_BFS/issues/2#issue-873886933)
+* [Implementando algoritmo BFS](https://github.com/Korzre/Snake_Game_BFS/issues/3#issue-873886933)
+* [Implementando algoritmo DFS](https://github.com/Korzre/Snake_Game_BFS/issues/4#issue-873886933)
