@@ -11,9 +11,13 @@ Só que atenção porque as maçãs não aparecem aleatoriamente, elas têm um n
 
 </h2> 
 
+O jogo tem 2 partes.
+<br>
+<br>
+<img src="https://image.flaticon.com/icons/png/128/1256/1256650.png" width = "50px"
+height="50px"> Agente persona
+<br>
+<img src="https://cdn.iconscout.com/icon/free/png-256/machine-58-450475.png" width = "50px"
+height="50px"> Agente IA
 
-
-
-
-
-<i>created by <a href="https://github.com/Korzre"><b>krz</b></a>.</i>
+**Atenção: O jogo ainda pode passar por alguns updates então tem cuidado com o download da versão.**
